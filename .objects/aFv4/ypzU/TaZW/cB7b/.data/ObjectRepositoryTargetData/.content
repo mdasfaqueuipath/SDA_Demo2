@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Ja22hsHfe0qCYcT5478-xA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="google.com" CVScreenId="5863b21e-c5c7-459d-a45e-217b55f5f1f5" CvElementArea="674, 500, 584, 55" CvType="InputBox" DesignTimeRectangle="724, 504, 443, 50" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='APjFqb' tag='TEXTAREA' /&gt;" Guid="aa40e044-a561-40b8-b462-07a56b1ccb41" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Google' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5863b21e-c5c7-459d-a45e-217b55f5f1f5" CvTextArea="827, 381, 279, 96" CvTextArgument="Google" CvType="Text" DesignTimeRectangle="832, 385, 272, 92" ElementType="Icon" FullSelectorArgument="&lt;webctrl aria-role='img' tag='svg' /&gt;" Guid="a5ba09c3-0728-4905-9385-97a4873b4cdb" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9efdeeb727cec0421ebcfbd3c8cbe97a.png" xmlns="">0bEcQJiZfO0qonrXS2uHXqg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
